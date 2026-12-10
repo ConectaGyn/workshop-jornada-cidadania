@@ -150,6 +150,12 @@ Integração de versionamento de dados e pipeline utilizando:
 
 ---
 
+## Contribuindo
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
 ## Licença
 
 Distribuído para fins educacionais no contexto da Jornada Cidadã PUC.
